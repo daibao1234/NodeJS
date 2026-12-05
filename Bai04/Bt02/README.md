@@ -1,28 +1,11 @@
 # BÀI 4 – XÂY DỰNG WEB VỚI EXPRESS FRAMEWORK
-## BÀI TẬP 02: WEBSITE TRA CỨU SẢN PHẨM
+## Bài tập 02: Website quản lý và tra cứu sản phẩm
 
-# PHẦN 1. MÔ TẢ CÁC LỆNH THỰC HIỆN VÀ KẾT QUẢ CHẠY TRÊN MÁY CÁ NHÂN (LOCALHOST)
+## PHẦN 1. MÔ TẢ CÁC LỆNH THỰC HIỆN VÀ KẾT QUẢ CHẠY TRÊN MÁY CÁ NHÂN (LOCALHOST)
 
-## 1. Cấu trúc thư mục
+Các lệnh thực hiện
 
-```text
-NodeJS/
-└── Bai04/
-    └── Bt02/
-        ├── app.js
-        ├── package.json
-        ├── README.md
-        ├── models/
-        ├── controllers/
-        ├── routes/
-        ├── views/
-        └── public/
-            └── css/
-```
-
-## 2. Các lệnh thực hiện
-
-**Bước 1: Di chuyển vào thư mục dự án**
+**Bước 1: Di chuyển vào thư mục Bt02**
 
 ```bash
 cd NodeJS/Bai04/Bt02
@@ -43,82 +26,96 @@ npm install express
 **Bước 4: Chạy chương trình**
 
 ```bash
+node app.js
+```
+
+Hoặc sử dụng:
+
+```bash
 npm start
 ```
 
 **Bước 5: Truy cập website**
 
+```text
 http://localhost:3000
+```
 
-## 3. Các chức năng chính
+Các chức năng của website
 
-- Tạo mảng dữ liệu ít nhất 10 sản phẩm gồm mã, tên, giá và danh mục.
-- Hiển thị danh sách sản phẩm.
-- Xem chi tiết sản phẩm tại `/products/:id`.
+- Hiển thị danh sách sản phẩm tại trang danh sách.
+- Xem chi tiết sản phẩm tại đường dẫn `/products/:id`.
 - Tìm kiếm sản phẩm theo tên tại `/search?name=...`.
 - Lọc sản phẩm theo giá tại `/filter?maxPrice=...`.
-- Xử lý trường hợp không tìm thấy sản phẩm.
+- Xử lý trường hợp không tìm thấy sản phẩm bằng thông báo phù hợp.
 
-## 4. Kết quả chạy trên máy cá nhân
+Kết quả chạy chương trình
 
-Các hình ảnh minh chứng cần có:
+Cài đặt Express 
 
-| STT | Nội dung hình ảnh |
-|---|---|
-| 01 | Khởi tạo dự án Node.js |
-| 02 | Cài đặt Express |
-| 03 | Chạy Server thành công |
-| 04 | Giao diện danh sách sản phẩm |
-| 05 | Giao diện chi tiết sản phẩm |
-| 06 | Chức năng tìm kiếm sản phẩm |
-| 07 | Chức năng lọc sản phẩm theo giá |
-| 08 | Thông báo không tìm thấy sản phẩm |
+Chạy server thành công
 
-# PHẦN 2. MÔ TẢ CÁCH TRIỂN KHAI TRÊN FREE HOST VÀ ĐƯỜNG LINK ỨNG DỤNG ĐÃ TRIỂN KHAI THÀNH CÔNG
+Hiển thị danh sách sản phẩm
 
-## 1. Nền tảng triển khai
+Xem chi tiết sản phẩm
 
-Sử dụng Render (Free Host) để triển khai website trực tuyến.
+Tìm kiếm sản phẩm theo tên
 
-## 2. Các bước triển khai
+Lọc sản phẩm theo giá
 
-- Bước 1: Đưa mã nguồn dự án Bt02 lên GitHub.
-- Bước 2: Truy cập https://render.com và đăng nhập.
-- Bước 3: Chọn New → Web Service.
-- Bước 4: Kết nối repository GitHub chứa dự án Bt02.
-- Bước 5: Cấu hình thông tin triển khai:
+Thông báo khi không tìm thấy sản phẩm
 
-| Thành phần | Giá trị |
-|---|---|
-| Runtime | Node |
-| Build Command | `npm install` |
-| Start Command | `npm start` |
-| Instance Type | Free |
 
-- Bước 6: Nhấn Deploy Web Service.
-- Bước 7: Chờ Render cài đặt và triển khai ứng dụng.
-- Bước 8: Sau khi triển khai thành công, truy cập đường link Render để kiểm tra website.
+## PHẦN 2. MÔ TẢ CÁCH TRIỂN KHAI TRÊN FREE HOST VÀ ĐƯỜNG LINK ỨNG DỤNG
 
-## 3. Đường link ứng dụng
+### 1. Nền tảng triển khai
 
-- **GitHub:** DÁN LINK REPOSITORY BT02 TẠI ĐÂY
-- **Render:** DÁN LINK WEBSITE ĐÃ TRIỂN KHAI TẠI ĐÂY
+Sử dụng nền tảng Render để triển khai website miễn phí (Free Host).
 
-## 4. Kết quả triển khai
+Website được lưu trữ mã nguồn trên GitHub và kết nối với Render để triển khai trực tuyến.
 
-- Nền tảng triển khai: Render.
-- Ngôn ngữ và môi trường: Node.js, Express.
-- Trạng thái: Deployed.
+### 2. Các bước triển khai
 
-Các hình ảnh minh chứng cần có:
+**Bước 1:** Đưa mã nguồn dự án Bt02 lên GitHub.
 
-| STT | Nội dung hình ảnh |
-|---|---|
-| 09 | Repository Bt02 trên GitHub |
-| 10 | Cấu hình Web Service trên Render |
-| 11 | Trạng thái Deploy thành công |
-| 12 | Giao diện website chạy trên Render |
+**Bước 2:** Truy cập https://render.com và đăng nhập tài khoản.
 
-# KẾT LUẬN
+**Bước 3:** Chọn New → Web Service.
 
-Qua bài thực hành, em đã biết cách sử dụng Node.js và Express Framework để xây dựng website tra cứu sản phẩm. Em đã thực hiện được các chức năng hiển thị danh sách, xem chi tiết, tìm kiếm và lọc sản phẩm theo giá. Ngoài ra, em đã biết cách quản lý mã nguồn bằng GitHub và triển khai website lên nền tảng Render Free Host.
+**Bước 4:** Kết nối repository GitHub chứa mã nguồn Bt02.
+
+**Bước 5:** Cấu hình thông tin triển khai:
+
+- Runtime: Node
+- Build Command: `npm install`
+- Start Command: `npm start`
+- Instance Type: Free
+
+**Bước 6:** Nhấn Deploy Web Service và chờ Render triển khai ứng dụng.
+
+**Bước 7:** Sau khi triển khai thành công, Render cung cấp đường link website có dạng:
+
+```text
+https://ten-du-an.onrender.com
+```
+
+Truy cập đường link để kiểm tra các chức năng của website.
+
+### 3. Kết quả triển khai
+
+- Trạng thái triển khai: Deployed.
+- Nền tảng: Render.
+- Mã nguồn: GitHub.
+
+**Link GitHub:** Dán link repository Bt02 tại đây.
+
+**Link website Render:** Dán link ứng dụng đã triển khai thành công tại đây.
+
+### 4. Hình ảnh minh chứng
+
+| STT | Hình ảnh | Nội dung |
+|---|---|---|
+| 1 | Screenshot 09 | Repository Bt02 trên GitHub |
+| 2 | Screenshot 10 | Cấu hình Web Service trên Render |
+| 3 | Screenshot 11 | Trạng thái Deploy thành công |
+| 4 | Screenshot 12 | Giao diện website chạy trên Render |
