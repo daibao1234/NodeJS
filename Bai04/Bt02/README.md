@@ -53,7 +53,7 @@ Kết quả chạy chương trình
 
 Cài đặt Express 
 
-(images/4.2 caidat express.png)
+![Cài đặt Express](images/4.2%20caidat%20express.png)
 Chạy server thành công
 
 Hiển thị danh sách sản phẩm
