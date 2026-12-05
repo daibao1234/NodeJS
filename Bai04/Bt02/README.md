@@ -57,21 +57,33 @@ Cài đặt Express
 
 Chạy server thành công
 
+<img width="624" height="44" alt="4 2 server chay thanh cong" src="https://github.com/user-attachments/assets/8c447b35-458f-459e-8b3f-b4f6bdc240c4" />
+
+
 
 Hiển thị danh sách sản phẩm
+
+<img width="1511" height="808" alt="4 2 danh sach san pham" src="https://github.com/user-attachments/assets/84acffc9-e0f3-49ee-aba1-23fec003248b" />
 
 
 Xem chi tiết sản phẩm
 
+<img width="1530" height="680" alt="4 2 xem chi tiet san pham" src="https://github.com/user-attachments/assets/ac77e3ca-4e81-492a-9478-289af45eb1e1" />
+
 
 Tìm kiếm sản phẩm theo tên
+
+<img width="1580" height="801" alt="4 2 tim kiem theo hang" src="https://github.com/user-attachments/assets/7531ebee-a3fc-4ce0-8d6e-eec278d9999d" />
 
 
 Lọc sản phẩm theo giá
 
+<img width="1589" height="712" alt="4 2 lọc san pham theo gia" src="https://github.com/user-attachments/assets/39cd45d6-2c08-404e-8e3b-a870fe2b9784" />
+
 
 Thông báo khi không tìm thấy sản phẩm
 
+<img width="1598" height="807" alt="4 2 ko tim thay san pham" src="https://github.com/user-attachments/assets/9337b742-74d9-4a63-b572-fa09d9faad09" />
 
 
 ## PHẦN 2. MÔ TẢ CÁCH TRIỂN KHAI TRÊN FREE HOST VÀ ĐƯỜNG LINK ỨNG DỤNG
