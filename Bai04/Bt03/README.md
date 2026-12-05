@@ -23,10 +23,10 @@ Xây dựng ứng dụng Web bằng Node.js và Express Framework, sử dụng M
 npm install
 ```
 
-**Bước 3:** Chạy chương trình theo tên file khởi động đã cấu hình:
+**Bước 3:** Khởi chạy chương trình:
 
 ```bash
-node bai03.js
+node app.js
 ```
 
 **Bước 4:** Mở trình duyệt và truy cập:
@@ -50,55 +50,55 @@ http://localhost:3000
 
 **Truy cập trang quản trị khi chưa đăng nhập**
 
-![Khi chưa đăng nhập](4.3%20khi%20chua%20dang%20nhap.png)
+![Khi chưa đăng nhập](./images/4.3%20khi%20chua%20dang%20nhap.png)
 
 **Đăng nhập thành công**
 
-![Đăng nhập thành công](4.3%20dang%20nhap%20thanh%20cong.png)
+![Đăng nhập thành công](./images/4.3%20dang%20nhap%20thanh%20cong.png)
 
 **Đăng nhập không chính xác**
 
-![Đăng nhập không chính xác](4.3%20dang%20nhap%20ko%20chinh%20xac.png)
+![Đăng nhập không chính xác](./images/4.3%20dang%20nhap%20ko%20chinh%20xac.png)
 
 ### 4.2. Kiểm tra các trạng thái HTTP
 
 **Kiểm tra lỗi 404 khi truy cập đường dẫn không tồn tại**
 
-![Lỗi 404](4.3%20loi%20404.png)
+![Lỗi 404](./images/4.3%20loi%20404.png)
 
 **Lệnh chạy chương trình**
 
-![Lệnh chạy](4.3%20lenh%20chay.png)
+![Lệnh chạy](./images/4.3%20lenh%20chay.png)
 
 ### 4.3. Kiểm tra Middleware và thống kê truy cập
 
 **Server Logs trên Localhost**
 
-![Server Log Localhost](4.3%20server%20log%20localhost.png)
+![Server Log Localhost](./images/4.3%20server%20log%20localhost.png)
 
 **Thống kê số lượng truy cập**
 
-![Thống kê truy cập](4.3%20thong%20ke%20truy%20cap.png)
+![Thống kê truy cập](./images/4.3%20thong%20ke%20truy%20cap.png)
 
 ### 4.4. Kiểm tra giao diện ứng dụng
 
 **Trang chủ**
 
-![Trang chủ](4.3%20trang%20chu%20.png)
+![Trang chủ](./images/4.3%20trang%20chu%20.png)
 
 **Trang tin tức**
 
-![Trang tin tức](4.3%20trang%20tin%20tuc.png)
+![Trang tin tức](./images/4.3%20trang%20tin%20tuc.png)
 
 ### 4.5. Triển khai ứng dụng lên Hosting miễn phí
 
 **Trang chủ sau khi triển khai Hosting**
 
-![Trang chủ Hosting](4.3%20trang%20chu%20hosting.png)
+![Trang chủ Hosting](./images/4.3%20trang%20chu%20hosting.png)
 
 **Server Logs trên Hosting miễn phí**
 
-![Server Log Hosting](4.3%20server%20log%20hosting%20free.png)
+![Server Log Hosting](./images/4.3%20server%20log%20hosting%20free.png)
 
 ## 5. Triển khai ứng dụng lên Free Hosting
 
@@ -107,7 +107,7 @@ http://localhost:3000
 - Kiểm tra hoạt động của các trang sau khi triển khai.
 - Theo dõi Server Logs để kiểm tra các yêu cầu truy cập từ người dùng.
 
-**Link ứng dụng đã triển khai:** 
+**Link ứng dụng đã triển khai:**
 
 [Điền đường dẫn Hosting của bạn tại đây]
 
