@@ -127,15 +127,17 @@ Truy cập đường link để kiểm tra các chức năng của website.
 - Nền tảng: Render.
 - Mã nguồn: GitHub.
 
-**Link GitHub:** Dán link repository Bt02 tại đây.
 
-**Link website Render:** Dán link ứng dụng đã triển khai thành công tại đây.
+**Link website Render:https://bai4-bt02.onrender.com/
 
 ### 4. Hình ảnh minh chứng
 
-| STT | Hình ảnh | Nội dung |
-|---|---|---|
-| 1 | Screenshot 09 | Repository Bt02 trên GitHub |
-| 2 | Screenshot 10 | Cấu hình Web Service trên Render |
-| 3 | Screenshot 11 | Trạng thái Deploy thành công |
-| 4 | Screenshot 12 | Giao diện website chạy trên Render |
+Trạng thái Deploy thành công
+
+<img width="1584" height="793" alt="4 2 dua len hosting mien phi" src="https://github.com/user-attachments/assets/2c1df4bb-7498-4159-9802-f626fb32e0a1" />
+
+
+Giao diện website chạy trên Render
+
+<img width="1592" height="763" alt="4 2 giao dien chay tren render" src="https://github.com/user-attachments/assets/0edc6651-f257-47c7-a033-0e1f6b987ad2" />
+
