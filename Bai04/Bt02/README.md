@@ -53,7 +53,7 @@ Kết quả chạy chương trình
 
 Cài đặt Express 
 
-![Cài đặt Express](images/4.2%20caidat%20express.png)
+![](images/4.2%20caidat%20express.png)
 
 Chạy server thành công
 
