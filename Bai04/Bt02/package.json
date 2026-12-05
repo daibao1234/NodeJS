@@ -1,0 +1,22 @@
+
+{
+  "name": "bt02",
+  "version": "1.0.0",
+  "description": "Website tra cuu xe Motorbike dia hinh",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": [
+    "motorbike",
+    "offroad",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

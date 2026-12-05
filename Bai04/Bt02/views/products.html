@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OFFROAD MOTORBIKE | Tra cứu xe địa hình</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container nav">
+        <h1 class="logo">OFFROAD<span> MOTORBIKE</span></h1>
+        <nav>
+            <a href="/">Trang chủ</a>
+            <a href="#products">Danh sách xe</a>
+            <a href="#about">Giới thiệu</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="subtitle">DISCOVER YOUR LIMITS</p>
+        <h2>CHINH PHỤC<br><span>MỌI ĐỊA HÌNH</span></h2>
+        <p>Khám phá những dòng xe Motorbike địa hình mạnh mẽ nhất.</p>
+        <a href="#products" class="btn">KHÁM PHÁ NGAY</a>
+    </div>
+</section>
+
+<section class="container search-section" id="products">
+    <h2>TRA CỨU XE ĐỊA HÌNH</h2>
+    <p>Tìm kiếm mẫu xe phù hợp với phong cách của bạn.</p>
+
+    <div class="search-box">
+        <input type="text" id="searchInput"
+            placeholder="Nhập tên xe hoặc hãng xe...">
+        <button onclick="searchProducts()">TÌM KIẾM</button>
+    </div>
+
+    <div class="filter-box">
+        <input type="number" id="maxPrice"
+            placeholder="Nhập giá tối đa (VNĐ)">
+        <button onclick="filterProducts()">LỌC GIÁ</button>
+        <button class="reset-btn" onclick="loadProducts()">TẤT CẢ XE</button>
+    </div>
+
+    <div id="message"></div>
+
+    <div class="product-grid" id="productList">
+        <p>Đang tải dữ liệu...</p>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div class="container">
+        <h2>VỀ OFFROAD MOTORBIKE</h2>
+        <p>
+            Website cung cấp thông tin tra cứu các dòng xe mô tô địa hình
+            nổi bật từ những thương hiệu nổi tiếng trên thế giới.
+            Giúp người dùng dễ dàng tìm hiểu thông số, giá bán và đặc điểm xe.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 OFFROAD MOTORBIKE | WEBSITE TRA CỨU XE ĐỊA HÌNH</p>
+</footer>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
