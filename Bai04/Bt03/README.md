@@ -107,7 +107,7 @@ http://localhost:3000
 - Kiểm tra hoạt động của các trang sau khi triển khai.
 - Theo dõi Server Logs để kiểm tra các yêu cầu truy cập từ người dùng.
 
-**Link ứng dụng đã triển khai:**
+**Link ứng dụng đã triển khai: https://bai04-bt03.onrender.com/
 
 [Điền đường dẫn Hosting của bạn tại đây]
 
