@@ -1,0 +1,92 @@
+doctype html
+html(lang="vi")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport" content="width=device-width, initial-scale=1.0")
+        title Kết quả học tập
+        style.
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+                background: #f3f5f9;
+                color: #202536;
+            }
+            .container {
+                max-width: 600px;
+                margin: 60px auto;
+                padding: 20px;
+            }
+            .panel {
+                background: white;
+                padding: 30px;
+                border-radius: 16px;
+                box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+            }
+            h1 {
+                text-align: center;
+            }
+            .name {
+                text-align: center;
+                color: #666;
+                margin-bottom: 25px;
+            }
+            .row {
+                display: flex;
+                justify-content: space-between;
+                padding: 15px 0;
+                border-bottom: 1px solid #eee;
+            }
+            .total {
+                background: #eef1ff;
+                padding: 20px;
+                border-radius: 10px;
+                margin-top: 20px;
+                text-align: center;
+            }
+            .score {
+                font-size: 35px;
+                font-weight: bold;
+                color: #405cf5;
+                margin-top: 10px;
+            }
+            .rank {
+                text-align: center;
+                font-size: 20px;
+                font-weight: bold;
+                margin-top: 20px;
+            }
+            a {
+                display: block;
+                text-align: center;
+                background: #405cf5;
+                color: white;
+                padding: 14px;
+                border-radius: 8px;
+                text-decoration: none;
+                margin-top: 25px;
+            }
+    body
+        .container
+            .panel
+                h1 Kết quả học tập
+                p.name Sinh viên: #{hoTen}
+
+                .row
+                    span Điểm thường xuyên
+                    strong #{diemThuongXuyen}
+
+                .row
+                    span Điểm giữa kỳ
+                    strong #{diemGiuaKy}
+
+                .row
+                    span Điểm cuối kỳ
+                    strong #{diemCuoiKy}
+
+                .total
+                    div Điểm trung bình
+                    .score #{diemTrungBinh}
+
+                .rank Xếp loại: #{xepLoai}
+
+                a(href="/") Quay lại
