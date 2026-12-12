@@ -32,19 +32,24 @@ Truy cập: http://localhost:3000/
 
 ### Giao diện trang chủ
 
-![Hình 4.4.1](images/4_4_1.png)
+<img width="1422" height="781" alt="4_4 1" src="https://github.com/user-attachments/assets/a11d4e12-91f4-4ebb-928a-8f90682373d8" />
+
 
 ### Nhập thông tin và điểm sinh viên
 
-![Hình 4.4.2](images/4_4_2.png)
+<img width="634" height="648" alt="4_4 2" src="https://github.com/user-attachments/assets/2ecb4596-32e9-4aff-901f-6262abc9552e" />
+
 
 ### Kết quả tính điểm
 
-![Hình 4.4.3](images/4_4_3.png)
+<img width="629" height="569" alt="4_4 3" src="https://github.com/user-attachments/assets/933c7c1b-8452-4f25-981e-afcf1a5cf47e" />
+
 
 ### Kiểm tra dữ liệu không hợp lệ
 
-![Hình 4.4.4](images/4_4_4.png)
+
+<img width="589" height="332" alt="4_4 4" src="https://github.com/user-attachments/assets/99f9778b-7ce9-44ba-a5ad-9f32c75e7bf4" />
+
 
 ## 4. Triển khai ứng dụng trên hosting
 
@@ -62,7 +67,8 @@ Các bước thực hiện:
 
 ### Hình ảnh ứng dụng trên hosting
 
-![Hình 4.4.5](images/4_4_5.png)
+<img width="1289" height="736" alt="4_4 5" src="https://github.com/user-attachments/assets/04554036-8ff0-4cbd-b10a-1d9f872d3813" />
+
 
 **Link Hosting:** https://bai04-bt04-0770.onrender.com/
 
