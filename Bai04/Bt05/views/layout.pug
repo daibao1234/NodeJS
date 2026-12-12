@@ -1,0 +1,26 @@
+
+doctype html
+html(lang="vi")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport" content="width=device-width, initial-scale=1.0")
+        title #{title} | BookSpace
+        link(rel="stylesheet" href="/css/style.css")
+    body
+        header.header
+            .header-container
+                a.brand(href="/books")
+                    .brand-icon B
+                    .brand-info
+                        h1 BookSpace
+                        p HỆ THỐNG QUẢN LÝ THƯ VIỆN
+                a.header-link(href="/books") Trang chủ
+
+        main.container
+            block content
+
+        footer.footer
+            p BookSpace - Hệ thống quản lý thư viện
+            p Bài thực hành Express Framework
+
+        block scripts

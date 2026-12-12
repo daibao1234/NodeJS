@@ -1,0 +1,42 @@
+
+extends ../layout
+
+block content
+    .form-page
+        .form-heading
+            p.eyebrow QUẢN LÝ DỮ LIỆU
+            h2= heading
+            p.subtitle Nhập đầy đủ thông tin của quyển sách.
+
+        .form-card
+            if error
+                .alert= error
+
+            form(method="POST" action=action)
+                .form-group
+                    label(for="title") Tên sách *
+                    input#title(type="text" name="title" required maxlength="150" placeholder="Nhập tên sách" value=book.title || '')
+
+                .form-group
+                    label(for="author") Tác giả *
+                    input#author(type="text" name="author" required maxlength="100" placeholder="Nhập tên tác giả" value=book.author || '')
+
+                .form-group
+                    label(for="category") Thể loại *
+                    input#category(type="text" name="category" required maxlength="60" placeholder="Ví dụ: Văn học, Công nghệ..." value=book.category || '')
+
+                .form-row
+                    .form-group
+                        label(for="year") Năm xuất bản *
+                        input#year(type="number" name="year" required min="1" max=new Date().getFullYear() placeholder="Năm xuất bản" value=book.year || '')
+                    .form-group
+                        label(for="quantity") Số lượng *
+                        input#quantity(type="number" name="quantity" required min="0" placeholder="Số lượng sách" value=book.quantity !== undefined ? book.quantity : 1)
+
+                .form-group
+                    label(for="description") Mô tả
+                    textarea#description(name="description" rows="4" placeholder="Nhập mô tả về quyển sách")= book.description || ''
+
+                .form-actions
+                    a.btn.btn-light(href="/books") Hủy
+                    button.btn.btn-primary(type="submit")= buttonText

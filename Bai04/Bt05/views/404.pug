@@ -1,0 +1,9 @@
+
+extends layout
+
+block content
+    .error-page
+        .error-number 404
+        h2 Không tìm thấy trang
+        p= message || 'Đường dẫn bạn truy cập không tồn tại.'
+        a.btn.btn-primary(href="/books") Quay về trang chủ

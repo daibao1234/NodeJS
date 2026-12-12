@@ -1,0 +1,44 @@
+
+extends ../layout
+
+block content
+    .detail-heading
+        div
+            p.eyebrow THÔNG TIN CHI TIẾT
+            h2 Chi tiết sách
+            p.subtitle Thông tin đầy đủ của đầu sách trong thư viện.
+        a.btn.btn-light(href="/books") ← Quay lại
+
+    section.detail-card
+        .detail-top
+            .book-cover
+                span BOOK
+                strong= book.id
+            div
+                span.category= book.category
+                h2= book.title
+                p.detail-author Tác giả: #{book.author}
+
+        .detail-grid
+            .detail-item
+                span Mã sách
+                strong= '#' + book.id
+            .detail-item
+                span Năm xuất bản
+                strong= book.year
+            .detail-item
+                span Số lượng
+                strong= book.quantity + ' quyển'
+            .detail-item
+                span Thể loại
+                strong= book.category
+
+        .description
+            h3 Giới thiệu sách
+            p= book.description || 'Chưa có mô tả cho quyển sách này.'
+
+        .detail-actions
+            a.btn.btn-primary(href='/books/' + book.id + '/edit') Chỉnh sửa thông tin
+            form(method="POST" action='/books/' + book.id + '/delete' onsubmit="return confirm('Bạn có chắc chắn muốn xóa sách này?')")
+                button.btn.btn-danger(type="submit") Xóa sách
+            a.btn.btn-light(href="/books") Danh sách sách

@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "title": "Dế Mèn Phiêu Lưu Ký",
+    "author": "Tô Hoài",
+    "category": "Văn học",
+    "year": 1941,
+    "quantity": 12,
+    "description": "Cuộc phiêu lưu của chú Dế Mèn và những bài học ý nghĩa về cuộc sống."
+  },
+  {
+    "id": 2,
+    "title": "Tuổi Thơ Dữ Dội",
+    "author": "Phùng Quán",
+    "category": "Văn học",
+    "year": 1988,
+    "quantity": 8,
+    "description": "Câu chuyện về những thiếu niên tham gia kháng chiến."
+  },
+  {
+    "id": 3,
+    "title": "Nhà Giả Kim",
+    "author": "Paulo Coelho",
+    "category": "Tiểu thuyết",
+    "year": 1988,
+    "quantity": 15,
+    "description": "Hành trình theo đuổi ước mơ và khám phá ý nghĩa cuộc sống."
+  },
+  {
+    "id": 4,
+    "title": "Đắc Nhân Tâm",
+    "author": "Dale Carnegie",
+    "category": "Kỹ năng sống",
+    "year": 1936,
+    "quantity": 10,
+    "description": "Những nguyên tắc giao tiếp và xây dựng mối quan hệ."
+  },
+  {
+    "id": 5,
+    "title": "Tôi Tài Giỏi, Bạn Cũng Thế",
+    "author": "Adam Khoo",
+    "category": "Kỹ năng sống",
+    "year": 2008,
+    "quantity": 9,
+    "description": "Phương pháp học tập và phát triển năng lực cá nhân."
+  },
+  {
+    "id": 6,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "Công nghệ",
+    "year": 2008,
+    "quantity": 6,
+    "description": "Các nguyên tắc viết mã nguồn sạch, dễ đọc và dễ bảo trì."
+  },
+  {
+    "id": 7,
+    "title": "Lập Trình JavaScript",
+    "author": "Jon Duckett",
+    "category": "Công nghệ",
+    "year": 2014,
+    "quantity": 7,
+    "description": "Giới thiệu JavaScript và cách xây dựng website tương tác."
+  },
+  {
+    "id": 8,
+    "title": "Không Gia Đình",
+    "author": "Hector Malot",
+    "category": "Văn học",
+    "year": 1878,
+    "quantity": 11,
+    "description": "Hành trình trưởng thành đầy thử thách của cậu bé Rémi."
+  },
+  {
+    "id": 9,
+    "title": "Tư Duy Nhanh Và Chậm",
+    "author": "Daniel Kahneman",
+    "category": "Tâm lý",
+    "year": 2011,
+    "quantity": 4,
+    "description": "Khám phá cách con người suy nghĩ và đưa ra quyết định."
+  },
+  {
+    "id": 10,
+    "title": "Thế Giới Phẳng",
+    "author": "Thomas L. Friedman",
+    "category": "Kinh tế",
+    "year": 2005,
+    "quantity": 5,
+    "description": "Phân tích sự thay đổi của thế giới trong thời đại toàn cầu hóa."
+  }
+]
