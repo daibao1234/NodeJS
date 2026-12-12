@@ -57,11 +57,10 @@ Các bước thực hiện:
 5. Nhấn Deploy Web Service và kiểm tra ứng dụng.
 
 ### Hình ảnh ứng dụng trên hosting
-![Hosting](images/hosting.png)
 
-**Link GitHub:** Dán link repository tại đây.
 
-**Link Hosting:** Dán link Render tại đây.
+
+**Link Hosting:** https://bai04-bt04-0770.onrender.com/
 
 ## 5. Kết luận
 
