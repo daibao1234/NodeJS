@@ -109,11 +109,12 @@ Truy cập: `http://localhost:3000`
 - Triển khai và kiểm tra website sau khi hoàn tất.
 
 
-**Link website:** Dán link hosting sau khi triển khai thành công.
+**Link website:** https://bai04-bt05-efbk.onrender.com/books
 
-<!-- Chèn ảnh: Website đã chạy thành công trên hosting -->
 
-![Website trên hosting](images/07-hosting.png)
+
+<img width="914" height="476" alt="hosting" src="https://github.com/user-attachments/assets/46bf09d4-94b8-419e-a39d-dd173379267c" />
+
 
 ## 7. Kết luận
 
