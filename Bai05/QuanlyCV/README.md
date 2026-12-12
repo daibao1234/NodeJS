@@ -260,7 +260,8 @@ Thêm biến môi trường trong phần Environment của Render:
 
 Giao diện Render sau khi triển khai thành công
 
-<img width="1591" height="850" alt="hosting" src="https://github.com/user-attachments/assets/776b2912-d013-4d24-9467-f891d71416b5" />
+
+
 
 
 ## 5. Kết luận
