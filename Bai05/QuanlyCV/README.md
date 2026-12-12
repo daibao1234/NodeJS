@@ -47,9 +47,8 @@ Khởi động ứng dụng Node.js/Express và kiểm tra kết nối đến c�
 
 **Hình 1: Server khởi động và kết nối MongoDB Atlas thành công**
 
-<!-- Chèn ảnh: images/server_running.png -->
+<img width="702" height="333" alt="server_running" src="https://github.com/user-attachments/assets/8874fb9a-2388-4d71-98c3-a7ded604bd03" />
 
-![Server Running](images/server_running.png)
 
 ### 2.2. Thêm mới công việc
 
@@ -61,9 +60,8 @@ Thực hiện gửi dữ liệu JSON để tạo một công việc mới và ki
 
 **Hình 2: Thêm mới công việc thành công**
 
-<!-- Chèn ảnh: images/post_create.png -->
+<img width="1598" height="845" alt="post_create" src="https://github.com/user-attachments/assets/b625b53c-d16f-424f-a572-2bfbfd45e6c1" />
 
-![Post Create](images/post_create.png)
 
 ### 2.3. Lấy danh sách công việc
 
@@ -75,9 +73,8 @@ Kiểm tra danh sách công việc đã được lưu trữ trong MongoDB Atlas.
 
 **Hình 3: Lấy danh sách công việc thành công**
 
-<!-- Chèn ảnh: images/get_all.png -->
+<img width="1152" height="732" alt="get_all" src="https://github.com/user-attachments/assets/1a044517-7b1c-4b29-8c4c-14a4a36f283c" />
 
-![Get All](images/get_all.png)
 
 ### 2.4. Xem chi tiết công việc theo ID
 
@@ -89,9 +86,8 @@ Truy vấn thông tin chi tiết của một công việc thông qua ID.
 
 **Hình 4: Xem chi tiết công việc thành công**
 
-<!-- Chèn ảnh: images/get_id.png -->
+<img width="1209" height="741" alt="get_id" src="https://github.com/user-attachments/assets/c83e1cfe-5795-4208-89a3-2e0b3c9190d8" />
 
-![Get ID](images/get_id.png)
 
 ### 2.5. Lọc công việc đã hoàn thành
 
@@ -103,9 +99,8 @@ Lọc và hiển thị danh sách các công việc có trạng thái hoàn thà
 
 **Hình 5: Lọc công việc theo trạng thái hoàn thành**
 
-<!-- Chèn ảnh: images/get_status.png -->
+<img width="1174" height="713" alt="get_status" src="https://github.com/user-attachments/assets/4c519d45-4f03-445e-959e-f0691c1f8b1c" />
 
-![Get Status](images/get_status.png)
 
 ### 2.6. Lọc công việc có mức độ ưu tiên cao
 
@@ -117,9 +112,8 @@ Lọc danh sách các công việc có mức độ ưu tiên cao.
 
 **Hình 6: Lọc công việc theo mức độ ưu tiên**
 
-<!-- Chèn ảnh: images/filter_priority.png -->
+<img width="1052" height="692" alt="fillter_priority" src="https://github.com/user-attachments/assets/4962e218-d212-45ed-8fa5-21ed305eca38" />
 
-![Filter Priority](images/filter_priority.png)
 
 ### 2.7. Cập nhật công việc
 
@@ -131,9 +125,8 @@ Thực hiện thay đổi thông tin công việc thông qua ID và kiểm tra d
 
 **Hình 7: Cập nhật công việc thành công**
 
-<!-- Chèn ảnh: images/put_update.png -->
+<img width="1061" height="664" alt="put_update" src="https://github.com/user-attachments/assets/a8163b6f-dd9f-463f-be44-e97753826afe" />
 
-![Put Update](images/put_update.png)
 
 ### 2.8. Xóa công việc
 
@@ -145,11 +138,9 @@ Thực hiện xóa công việc theo ID và kiểm tra kết quả trả về t�
 
 **Hình 8: Xóa công việc thành công**
 
-<!-- Chèn ảnh: images/put_delete.png -->
+<img width="1044" height="657" alt="put_delete" src="https://github.com/user-attachments/assets/e8c61bb5-b4db-4be9-9452-0d92b9a40408" />
 
-![Put Delete](images/put_delete.png)
 
----
 
 ## 3. Kiểm thử các trường hợp dữ liệu không hợp lệ
 
@@ -165,9 +156,8 @@ Kiểm tra trường hợp gửi dữ liệu thiếu hoặc không đáp ứng y
 
 **Hình 9: Kiểm tra lỗi dữ liệu thêm mới không hợp lệ**
 
-<!-- Chèn ảnh: images/error_400body.png -->
+<img width="1033" height="509" alt="error_400body" src="https://github.com/user-attachments/assets/0a375758-7a7d-4be8-89c2-6768b252ee06" />
 
-![Error 400 Body](images/error_400body.png)
 
 ### 3.2. ID không đúng định dạng ObjectId
 
@@ -179,9 +169,8 @@ Kiểm tra trường hợp truyền ID không đúng định dạng ObjectId c�
 
 **Hình 10: Kiểm tra lỗi ID không hợp lệ**
 
-<!-- Chèn ảnh: images/error_400id.png -->
+<img width="1034" height="520" alt="error_400id" src="https://github.com/user-attachments/assets/e51caca2-0703-43fb-8f9a-3a6356d73b90" />
 
-![Error 400 ID](images/error_400id.png)
 
 ### 3.3. Không tìm thấy công việc
 
@@ -193,11 +182,9 @@ Kiểm tra trường hợp ID đúng định dạng nhưng không tồn tại tr
 
 **Hình 11: Kiểm tra lỗi không tìm thấy công việc**
 
-<!-- Chèn ảnh: images/error_404not_found.png -->
+<img width="1012" height="523" alt="error_404not_found" src="https://github.com/user-attachments/assets/431062ea-4152-41ca-82d8-f1feab06df8f" />
 
-![Error 404 Not Found](images/error_404not_found.png)
 
----
 
 ## 4. Triển khai ứng dụng trên Free Hosting và đường link truy cập
 
@@ -227,9 +214,7 @@ NodeJS/
         ├── package.json
         ├── package-lock.json
         └── README.md
-```
 
-Không đưa các thư mục `node_modules` và file `.env` chứa thông tin kết nối cơ sở dữ liệu lên GitHub.
 
 **Bước 3: Tạo Web Service trên Render**
 
@@ -254,8 +239,6 @@ Thêm biến môi trường trong phần Environment của Render:
 |---|---|
 | `MONGODB_URI` | Chuỗi kết nối MongoDB Atlas |
 
-Không công khai chuỗi kết nối có chứa mật khẩu cơ sở dữ liệu.
-
 **Bước 5: Deploy ứng dụng**
 
 - Nhấn Deploy Web Service.
@@ -267,31 +250,18 @@ Không công khai chuỗi kết nối có chứa mật khẩu cơ sở dữ li�
 
 - **URL ứng dụng:**
 
-  `https://<ten-service-cua-ban>.onrender.com`
+  https://bai05-quanlycv-4mkx.onrender.com/
 
 - **Endpoint API:**
 
-  `https://<ten-service-cua-ban>.onrender.com/api/tasks`
+  https://bai05-quanlycv-4mkx.onrender.com/api/tasks
 
-- **GitHub Repository:**
+### 4.3. kết quả triển khai trên Hosting
 
-  `Dán link repository GitHub tại đây`
+Giao diện Render sau khi triển khai thành công
 
-### 4.3. Hình ảnh kết quả triển khai trên Hosting
+<img width="1591" height="850" alt="hosting" src="https://github.com/user-attachments/assets/776b2912-d013-4d24-9467-f891d71416b5" />
 
-**Hình 12: Giao diện Render sau khi triển khai thành công**
-
-<!-- Chèn ảnh chụp màn hình Render Deploy thành công tại đây -->
-
-![Render Deployment](images/hosting_deployment.png)
-
-**Hình 13: Kiểm tra API trên Hosting thành công**
-
-<!-- Chèn ảnh Postman kiểm tra API bằng URL Render tại đây -->
-
-![Hosting API Result](images/hosting_api_result.png)
-
----
 
 ## 5. Kết luận
 
