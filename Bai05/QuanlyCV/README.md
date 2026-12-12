@@ -258,11 +258,7 @@ Thêm biến môi trường trong phần Environment của Render:
 
 ### 4.3. kết quả triển khai trên Hosting
 
-Giao diện Render sau khi triển khai thành công
-
-
-
-
+triển khai thành công lên hosting
 
 ## 5. Kết luận
 
