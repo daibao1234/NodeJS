@@ -31,16 +31,20 @@ Truy cập: http://localhost:3000/
 ## 3. Hình ảnh kết quả trên localhost
 
 ### Giao diện trang chủ
-![Trang chủ](images/trang-chu.png)
+
+![Hình 4.4.1](images/4_4_1.png)
 
 ### Nhập thông tin và điểm sinh viên
-![Nhập điểm](images/nhap-diem.png)
+
+![Hình 4.4.2](images/4_4_2.png)
 
 ### Kết quả tính điểm
-![Kết quả](images/ket-qua.png)
+
+![Hình 4.4.3](images/4_4_3.png)
 
 ### Kiểm tra dữ liệu không hợp lệ
-![Kiểm tra lỗi](images/kiem-tra-loi.png)
+
+![Hình 4.4.4](images/4_4_4.png)
 
 ## 4. Triển khai ứng dụng trên hosting
 
@@ -58,7 +62,7 @@ Các bước thực hiện:
 
 ### Hình ảnh ứng dụng trên hosting
 
-
+![Hình 4.4.5](images/4_4_5.png)
 
 **Link Hosting:** https://bai04-bt04-0770.onrender.com/
 
