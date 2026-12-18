@@ -250,7 +250,7 @@ Thêm biến môi trường trong phần Environment của Render:
 
 - **URL ứng dụng:**
 
-**URL ứng dụng:** [https://bai05-quanlycv-4mkx.onrender.com/](https://bai05-quanlycv-4mkx.onrender.com/)
+**URL ứng dụng:** [https://bai05-quanlycv-4mkx.onrender.com/])
 
 - **Endpoint API:**
 
