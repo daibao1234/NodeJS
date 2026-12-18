@@ -47,7 +47,7 @@ Khởi động ứng dụng Node.js/Express và kiểm tra kết nối đến c�
 
 **Hình 1: Server khởi động và kết nối MongoDB Atlas thành công**
 
-<img width="702" height="333" alt="server_running" src="https://github.com/user-attachments/assets/8874fb9a-2388-4d71-98c3-a7ded604bd03" />
+<img width="512" height="242" alt="image" src="https://github.com/user-attachments/assets/139b97d5-b2f8-4c24-a51d-1618a6bf8937" />
 
 
 ### 2.2. Thêm mới công việc
